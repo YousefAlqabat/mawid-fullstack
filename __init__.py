@@ -1,0 +1,1 @@
+"""MAWID appointment booking API."""

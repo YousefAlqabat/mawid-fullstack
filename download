@@ -1,0 +1,32 @@
+# Python and local development
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Runtime data, session storage and exports
+/data/
+*.sqlite3*
+*.sqlite
+*.db
+*.db-*
+*.log
+mawid-appointments*.csv
+
+# Credentials and machine-specific settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
